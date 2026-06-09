@@ -1,11 +1,14 @@
-# Achievements Playground
+# dotfiles
 
-Временный репозиторий для получения GitHub-ачивок.
+Личные конфиги для терминала, git и редактора.
 
-## Фича 1
+## Состав
+- `zsh/` — алиасы и промпт
+- `git/` — глобальный gitconfig
+- `editor/` — настройки редактора
 
-Добавлено через PR с соавтором.
-
-## Фича 2
-
-Второй PR для Pull Shark.
+## Установка
+```bash
+git clone https://github.com/JIeGeNDa17/dotfiles.git
+cd dotfiles && ./install.sh
+```
